@@ -1,0 +1,98 @@
+id_produit;code_ean;libelle_produit;id_categorie;gamme;contenance;unite_contenance;prix_vente_ttc_eur;cout_achat_ht_eur;taux_tva_fr;date_lancement;statut_produit;est_bio;date_maj
+VF100012;3025859522293;Gel-crème Monoï des Îles 100ml;2;Monoï des Îles;100;ml;34.95;8.65;20.0;2020-11-14;ACTIF;N;2026-01-01 02:00:00
+VF100132;3811879095164;Rouge à lèvres Élixir Jeunesse 10ml;15;Élixir Jeunesse;10;ml;17.95;5.73;20.0;2017-12-14;ACTIF;N;2026-01-01 02:00:00
+VF100035;3789271130436;Gel nettoyant Fleur d'Oranger 75ml;4;Fleur d'Oranger;75;ml;48.95;10.85;20.0;2023-12-13;ACTIF;N;2026-01-01 02:00:00
+VF100019;3117290841235;Sérum concentré Aloe Vera Bio 100ml;3;Aloe Vera Bio;100;ml;44.95;10.47;20.0;2019-10-24;ACTIF;N;2026-01-01 02:00:00
+VF100066;3666036677688;Lait corps Sève de Bouleau 50ml;8;Sève de Bouleau;50;ml;10.95;2.68;20.0;2017-02-03;ACTIF;N;2026-01-01 02:00:00
+VF100222;3915787956136;Coffret parfum Sève de Bouleau 50ml;31;Sève de Bouleau;50;ml;44.95;10.68;20.0;2023-11-15;ACTIF;N;2026-01-01 02:00:00
+VF100115;3774593263562;Mascara Rose Sauvage 5ml;14;Rose Sauvage;5;ml;10.25;3.48;20.0;2016-12-10;ARRETE;O;2026-01-01 02:00:00
+VF100169;3819558451838;Shampooing solide Figue de Barbarie 30g;22;Figue de Barbarie;30;g;7.79;2.40;20.0;2022-07-16;ACTIF;N;2026-01-01 02:00:00
+VF100049;3248849496897;Masque tissu Figue de Barbarie 15g;5;Figue de Barbarie;15;g;26.95;8.58;20.0;2016-08-22;ACTIF;N;2026-01-01 02:00:00
+VF100041;3860495136885;Masque purifiant Fleur d'Oranger 100g;5;Fleur d'Oranger;100;g;9.25;2.15;20.0;2017-06-28;ACTIF;O;2026-01-01 02:00:00
+VF100165;3771932723480;Shampooing Menthe Fraîche 75ml;22;Menthe Fraîche;75;ml;8.75;2.47;20.0;2021-08-02;ACTIF;O;2026-01-01 02:00:00
+VF100121;3341077687472;Crayon yeux Sève de Bouleau 10ml;14;Sève de Bouleau;10;ml;25.95;6.52;20.0;2021-07-10;ACTIF;N;2026-01-01 02:00:00
+VF100020;3906024211679;Sérum concentré Lavande de Provence 100ml;3;Lavande de Provence;100;ml;26.95;7.50;20.0;2019-03-07;ACTIF;N;2026-01-01 02:00:00
+VF100227;3643007379295;Coffret bien-être Élixir Jeunesse 30ml;32;Élixir Jeunesse;30;ml;61.95;15.35;20.0;2018-08-24;ACTIF;N;2026-01-01 02:00:00
+VF100045;3058213078457;Masque purifiant Élixir Jeunesse 50g;5;Élixir Jeunesse;50;g;47.95;15.42;20.0;2016-01-23;ACTIF;N;2026-01-01 02:00:00
+VF100208;3084724890940;Eau de toilette homme Figue de Barbarie 250ml;28;Figue de Barbarie;250;ml;25.95;5.35;20.0;2019-12-27;ACTIF;O;2026-01-01 02:00:00
+VF100198;3926824799224;Baume après-rasage Camomille Douce 75g;26;Camomille Douce;75;g;25.95;7.03;20.0;2019-02-13;ACTIF;O;2026-01-01 02:00:00
+VF100023;3952573508616;Huile-sérum Sève de Bouleau 30ml;3;Sève de Bouleau;30;ml;32.95;9.09;20.0;2020-07-18;ACTIF;N;2026-01-01 02:00:00
+VF100108;3113477675487;BB crème Sève de Bouleau 5ml;13;Sève de Bouleau;5;ml;8.29;2.33;20.0;2021-05-05;ACTIF;N;2026-01-01 02:00:00
+VF100238;3876098784816;Sérum concentré Figue de Barbarie Édition 2026 75ml;3;Figue de Barbarie;75;ml;35.95;9.31;20.0;2026-04-15;ACTIF;N;2026-01-01 02:00:00
+VF100034;3130564007807;Gel nettoyant Hydra Végétal 30ml;4;Hydra Végétal;30;ml;8.79;2.90;20.0;2023-10-23;ACTIF;N;2026-01-01 02:00:00
+VF100203;3710354819042;Gel hydratant homme Karité Nourrissant 150ml;27;Karité Nourrissant;150;ml;25.95;5.64;20.0;2019-02-16;ACTIF;N;2026-01-01 02:00:00
+VF100221;3493822881714;Coffret parfum Karité Nourrissant 200ml;31;Karité Nourrissant;200;ml;65.95;16.09;20.0;2018-08-08;ACTIF;O;2026-01-01 02:00:00
+VF100229;3485784957026;Coffret parfum Karité Nourrissant Édition 2025 150ml;31;Karité Nourrissant;150;ml;65.95;16.10;20.0;2025-09-01;ACTIF;N;2026-01-01 02:00:00
+VF100097;3926027903950;Fond de teint Hydra Végétal 30ml;13;Hydra Végétal;30;ml;8.75;2.09;20.0;2022-12-26;ACTIF;O;2026-01-01 02:00:00
+VF100058;3603095461383;Contour des yeux Lavande de Provence 100ml;6;Lavande de Provence;100;ml;15.95;3.54;20.0;2018-10-15;ACTIF;N;2026-01-01 02:00:00
+VF100182;3812128914278;Masque cheveux Menthe Fraîche 30g;24;Menthe Fraîche;30;g;6.25;1.41;20.0;2024-03-25;ARRETE;N;2026-01-01 02:00:00
+VF100089;3842938604717;Gommage corps Camomille Douce 75g;10;Camomille Douce;75;g;8.29;2.43;20.0;2018-12-01;ACTIF;N;2026-01-01 02:00:00
+VF100216;3421393849178;Coffret routine visage Thé Vert 250ml;30;Thé Vert;250;ml;32.95;11.19;20.0;2018-08-12;ACTIF;N;2026-01-01 02:00:00
+VF100074;3797467690235;Gel douche Élixir Jeunesse 150ml;9;Élixir Jeunesse;150;ml;14.95;4.27;20.0;2019-01-07;ACTIF;N;2026-01-01 02:00:00
+VF100007;3585587541248;Crème de nuit Sève de Bouleau 400ml;2;Sève de Bouleau;400;ml;34.95;9.65;20.0;2019-01-25;ACTIF;N;2026-01-01 02:00:00
+VF100067;3603930476428;Baume nourrissant Aloe Vera Bio 75g;8;Aloe Vera Bio;75;g;14.95;4.05;20.0;2023-11-10;ACTIF;N;2026-01-01 02:00:00
+VF100001;3610136160908;Crème de jour Lavande de Provence 200ml;2;Lavande de Provence;200;ml;22.95;6.63;20.0;2019-02-13;ACTIF;O;2026-01-01 02:00:00
+VF100032;3529962860790;Gel nettoyant Karité Nourrissant 250ml;4;Karité Nourrissant;250;ml;14.95;4.12;20.0;2022-11-23;ACTIF;N;2026-01-01 02:00:00
+VF100054;3113923443570;Soin anti-rides Hydra Végétal 30ml;6;Hydra Végétal;30;ml;9.29;2.85;20.0;2016-01-03;ACTIF;N;2026-01-01 02:00:00
+VF100002;3091833139012;Crème de jour Monoï des Îles 200ml;2;Monoï des Îles;200;ml;16.95;4.92;20.0;2023-06-17;ACTIF;N;2026-01-01 02:00:00
+VF100242;3400126417987;Baume après-rasage Fleur d'Oranger Édition 2026 75g;26;Fleur d'Oranger;75;g;21.95;6.21;20.0;2026-04-15;ACTIF;N;2026-01-01 02:00:00
+VF100172;3164162110152;Shampooing solide Rose Sauvage 150g;22;Rose Sauvage;150;g;7.75;2.52;20.0;2018-07-15;ACTIF;N;2026-01-01 02:00:00
+VF100120;3943813489805;Crayon yeux Figue de Barbarie 8ml;14;Figue de Barbarie;8;ml;24.95;6.80;20.0;2018-02-24;ACTIF;N;2026-01-01 02:00:00
+VF100016;3483452975602;Gel-crème Menthe Fraîche 400ml;2;Menthe Fraîche;400;ml;14.95;4.56;20.0;2019-10-08;ACTIF;O;2026-01-01 02:00:00
+VF100015;3218038211535;Gel-crème Figue de Barbarie 50ml;2;Figue de Barbarie;50;ml;13.95;3.12;20.0;2023-10-19;ACTIF;N;2026-01-01 02:00:00
+VF100148;3144431029218;Dissolvant doux Élixir Jeunesse 8ml;16;Élixir Jeunesse;8;ml;6.25;2.24;20.0;2024-09-05;ACTIF;O;2026-01-01 02:00:00
+VF100037;3342277752427;Lait démaquillant Élixir Jeunesse 100ml;4;Élixir Jeunesse;100;ml;38.95;12.44;20.0;2016-12-02;ACTIF;N;2026-01-01 02:00:00
+VF100144;3567131788694;Dissolvant doux Camomille Douce 8ml;16;Camomille Douce;8;ml;16.95;3.89;20.0;2018-05-10;ACTIF;N;2026-01-01 02:00:00
+VF100114;3047574863352;Mascara Karité Nourrissant 3ml;14;Karité Nourrissant;3;ml;9.25;2.16;20.0;2023-08-15;ACTIF;O;2026-01-01 02:00:00
+VF100003;3878761969059;Crème de jour Rose Sauvage 250ml;2;Rose Sauvage;250;ml;40.95;12.75;20.0;2018-12-11;ACTIF;N;2026-01-01 02:00:00
+VF100143;3473577677921;Vernis Lavande de Provence 3ml;16;Lavande de Provence;3;ml;22.95;7.45;20.0;2020-11-24;ACTIF;N;2026-01-01 02:00:00
+VF100189;3286804048729;Huile capillaire Thé Vert 15ml;24;Thé Vert;15;ml;12.95;3.41;20.0;2022-08-25;ACTIF;O;2026-01-01 02:00:00
+VF100103;3894983574215;Poudre libre Thé Vert 5g;13;Thé Vert;5;g;8.79;2.74;20.0;2020-04-10;ACTIF;N;2026-01-01 02:00:00
+VF100056;3532918551340;Contour des yeux Aloe Vera Bio 250ml;6;Aloe Vera Bio;250;ml;12.95;4.20;20.0;2017-05-10;ACTIF;O;2026-01-01 02:00:00
+VF100159;3345443497767;Eau de toilette Argan Précieux 100ml;19;Argan Précieux;100;ml;48.95;16.79;20.0;2017-12-02;ACTIF;N;2026-01-01 02:00:00
+VF100117;3947175344802;Mascara Menthe Fraîche 8ml;14;Menthe Fraîche;8;ml;19.95;6.97;20.0;2020-05-26;ACTIF;O;2026-01-01 02:00:00
+VF100129;3475015840177;Rouge à lèvres Rose Sauvage 10ml;15;Rose Sauvage;10;ml;12.95;2.67;20.0;2024-07-19;ACTIF;N;2026-01-01 02:00:00
+VF100178;3066820367845;Après-shampooing Figue de Barbarie 400ml;23;Figue de Barbarie;400;ml;7.25;2.34;20.0;2017-05-01;ACTIF;N;2026-01-01 02:00:00
+VF100134;3381377043902;Baume lèvres teinté Monoï des Îles 10g;15;Monoï des Îles;10;g;17.95;5.28;20.0;2018-06-10;ACTIF;N;2026-01-01 02:00:00
+VF100073;3989650030382;Gel douche Karité Nourrissant 400ml;9;Karité Nourrissant;400;ml;17.95;4.48;20.0;2024-12-03;ACTIF;O;2026-01-01 02:00:00
+VF100234;3939904621915;Crème de Sève de Bouleau Édition 2025 400ml;2;Sève de Bouleau;400;ml;34.95;9.65;20.0;2025-09-01;ACTIF;N;2026-01-01 02:00:00
+VF100142;3881364932194;Vernis Sève de Bouleau 10ml;16;Sève de Bouleau;10;ml;19.95;5.63;20.0;2021-11-27;ACTIF;N;2026-01-01 02:00:00
+VF100086;3478969046607;Gommage corps Argan Précieux 100g;10;Argan Précieux;100;g;9.29;2.90;20.0;2022-06-10;ACTIF;N;2026-01-01 02:00:00
+VF100215;3576945044613;Coffret routine visage Sève de Bouleau 30ml;30;Sève de Bouleau;30;ml;27.95;6.95;20.0;2019-08-11;ARRETE;N;2026-01-01 02:00:00
+VF100151;3186698961985;Eau de parfum Argan Précieux 150ml;18;Argan Précieux;150;ml;32.95;10.99;20.0;2016-09-25;ACTIF;O;2026-01-01 02:00:00
+VF100196;3230584033778;Mousse à raser Élixir Jeunesse 15ml;26;Élixir Jeunesse;15;ml;8.79;1.89;20.0;2017-10-09;ACTIF;O;2026-01-01 02:00:00
+VF100070;3047837355303;Baume nourrissant Rose Sauvage 100g;8;Rose Sauvage;100;g;16.95;3.85;20.0;2022-02-13;ACTIF;N;2026-01-01 02:00:00
+VF100111;3599467700795;BB crème Aloe Vera Bio 3ml;13;Aloe Vera Bio;3;ml;14.95;3.74;20.0;2020-10-19;ACTIF;O;2026-01-01 02:00:00
+VF100080;3552194685473;Huile de douche Figue de Barbarie 100ml;9;Figue de Barbarie;100;ml;10.29;3.28;20.0;2022-12-27;ACTIF;N;2026-01-01 02:00:00
+VF100207;3187242251140;Gel hydratant homme Argan Précieux 250ml;27;Argan Précieux;250;ml;11.95;3.35;20.0;2019-12-21;ACTIF;N;2026-01-01 02:00:00
+VF100230;3318631298186;Masque purifiant Aloe Vera Bio Édition 2026 100g;5;Aloe Vera Bio;100;g;9.25;2.15;20.0;2026-04-15;ACTIF;O;2026-01-01 02:00:00
+VF100223;3530237733920;Coffret parfum Lavande de Provence 50ml;31;Lavande de Provence;50;ml;70.95;16.20;20.0;2022-06-04;ACTIF;O;2026-01-01 02:00:00
+VF100211;3311641557509;Eau de toilette homme Lavande de Provence 400ml;28;Lavande de Provence;400;ml;12.95;3.23;20.0;2021-08-08;ACTIF;N;2026-01-01 02:00:00
+VF100125;3783927118797;Palette fards Menthe Fraîche 8ml;14;Menthe Fraîche;8;ml;18.95;5.14;20.0;2023-11-22;ACTIF;N;2026-01-01 02:00:00
+VF100048;3854910799132;Masque tissu Karité Nourrissant 150g;5;Karité Nourrissant;150;g;33.99;12.26;20.0;2019-09-18;ARRETE;N;2026-01-01 02:00:00
+VF100071;3446522412946;Baume nourrissant Camomille Douce 200g;8;Camomille Douce;200;g;15.95;4.58;20.0;2020-05-09;ARRETE;O;2026-01-01 02:00:00
+VF100099;3894869889655;Fond de teint Camomille Douce 3ml;13;Camomille Douce;3;ml;14.99;5.48;20.0;2023-02-25;ARRETE;O;2026-01-01 02:00:00
+VF100039;3200395262001;Lait démaquillant Hydra Végétal 250ml;4;Hydra Végétal;250;ml;15.99;5.36;20.0;2020-04-03;ARRETE;N;2026-01-01 02:00:00
+VF100028;3469594262643;Eau micellaire Lavande de Provence 100ml;4;Lavande de Provence;100;ml;42.95;11.96;20.0;2024-02-18;ARRETE;N;2026-01-01 02:00:00
+VF100180;3560806393091;Masque cheveux Rose Sauvage 250g;24;Rose Sauvage;250;g;13.95;3.34;20.0;2016-12-05;ARRETE;N;2026-01-01 02:00:00
+VF100082;3346648539855;Huile de douche Monoï des Îles 15ml;9;Monoï des Îles;15;ml;4.99;1.43;20.0;2021-08-20;ARRETE;N;2026-01-01 02:00:00
+VF100011;3287415441709;Gel-crème Karité Nourrissant 150ml;2;Karité Nourrissant;150;ml;19.95;6.80;20.0;2024-01-27;ARRETE;N;2026-01-01 02:00:00
+VF100105;3823145526821;Poudre libre Monoï des Îles 10g;13;Monoï des Îles;10;g;19.99;6.66;20.0;2018-12-22;ARRETE;N;2026-01-01 02:00:00
+VF100145;3438018083737;Dissolvant doux Aloe Vera Bio 10ml;16;Aloe Vera Bio;10;ml;21.95;6.52;20.0;2017-12-02;ARRETE;N;2026-01-01 02:00:00
+VF100013;3164214430688;Gel-crème Hydra Végétal 75ml;2;Hydra Végétal;75;ml;45.95;10.61;20.0;2019-10-26;ARRETE;N;2026-01-01 02:00:00
+VF100157;3138716381737;Eau de toilette Camomille Douce 400ml;19;Camomille Douce;400;ml;18.99;6.97;20.0;2022-06-17;ARRETE;N;2026-01-01 02:00:00
+VF100072;3977066171160;Baume nourrissant Fleur d'Oranger 15g;8;Fleur d'Oranger;15;g;10.95;3.45;20.0;2017-06-20;ARRETE;O;2026-01-01 02:00:00
+VF100085;3794599611416;Gommage corps Hydra Végétal 15g;10;Hydra Végétal;15;g;6.95;1.86;20.0;2021-01-27;ARRETE;N;2026-01-01 02:00:00
+VF100075;3339822108299;Gel douche Sève de Bouleau 15ml;9;Sève de Bouleau;15;ml;9.95;3.33;20.0;2021-05-27;ARRETE;N;2026-01-01 02:00:00
+VF100231;3961833676081;Masque cheveux Rose Sauvage Édition 2026 30g;24;Rose Sauvage;30;g;5.95;1.41;20.0;2026-03-01;ACTIF;N;2026-01-01 02:00:00
+VF100236;3732491430552;Gel hydratant Thé Vert Édition 2026 250ml;27;Thé Vert;250;ml;10.95;3.35;20.0;2026-03-01;ACTIF;N;2026-01-01 02:00:00
+VF100239;3674439953936;Crème de Camomille Douce Édition 2026 200ml;2;Camomille Douce;200;ml;15.95;4.92;20.0;2026-04-15;ACTIF;N;2026-01-01 02:00:00
+VF100245;3744249057366;BB crème Fleur d'Oranger Édition 2026 30ml;13;Fleur d'Oranger;30;ml;10.99;3.87;20.0;2026-04-15;ACTIF;O;2026-01-01 02:00:00
+VF100246;3912183727604;Huile de Figue de Barbarie Édition 2026 30ml;9;Figue de Barbarie;30;ml;4.99;1.21;20.0;2026-03-01;ACTIF;N;2026-01-01 02:00:00
+VF100247;3610422494443;Après-shampooing Argan Sève de Bouleau Édition 2026 150ml;23;Sève de Bouleau;150;ml;9.95;3.44;20.0;2026-04-15;ACTIF;O;2026-01-01 02:00:00
+VF100248;3828790137553;Crème de Fleur d'Oranger Édition 2026 100ml;2;Fleur d'Oranger;100;ml;19.99;6.99;20.0;2026-04-15;ACTIF;N;2026-01-01 02:00:00
+VF100251;3098172124304;Eau de Élixir Jeunesse Édition 2026 30ml;18;Élixir Jeunesse;30;ml;53.99;19.85;20.0;2026-04-15;ACTIF;N;2026-01-01 02:00:00
+VF100253;3159578801598;Eau micellaire Lavande de Provence Édition 2026 15ml;4;Lavande de Provence;15;ml;29.95;9.09;20.0;2026-04-15;ACTIF;N;2026-01-01 02:00:00
+VF100254;3369749765251;Eau de Sève de Bouleau Édition 2026 400ml;18;Sève de Bouleau;400;ml;52.95;17.27;20.0;2026-03-01;ACTIF;O;2026-01-01 02:00:00
+VF100256;3726246174374;Palette fards Lavande de Provence Édition 2026 10ml;14;Lavande de Provence;10;ml;12.95;3.05;20.0;2026-03-01;ACTIF;N;2026-01-01 02:00:00
+VF100258;3023669459449;Coffret routine Aloe Vera Bio Édition 2026 30ml;30;Aloe Vera Bio;30;ml;25.95;6.95;20.0;2026-03-01;ACTIF;N;2026-01-01 02:00:00

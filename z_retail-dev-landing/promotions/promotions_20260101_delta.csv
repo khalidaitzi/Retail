@@ -1,0 +1,7 @@
+code_promo;libelle_promo;type_remise;valeur_remise;date_debut;date_fin;id_campagne;montant_min_achat;pays_eligibles
+HIVER26;Soldes d'hiver - 30%;POURCENTAGE;30;2026-01-07;2026-02-03;CMP2025010;0;TOUS
+LOVE26;Saint-Valentin - 15%;POURCENTAGE;15;2026-02-02;2026-02-14;CMP2025011;0;TOUS
+RAMADAN26;Ramadan Karim (Maroc) - 25%;POURCENTAGE;25;2026-02-18;2026-03-19;CMP2025012;0;MA
+PRINTEMPS26;Printemps des soins - 5€ offerts;MONTANT;5;2026-03-20;2026-04-10;CMP2025013;25;TOUS
+MAMAN26;Fête des mères - 20%;POURCENTAGE;20;2026-05-18;2026-05-31;CMP2025014;0;TOUS
+ETE26;Soldes d'été - 30%;POURCENTAGE;30;2026-06-24;2026-07-21;CMP2025015;0;TOUS

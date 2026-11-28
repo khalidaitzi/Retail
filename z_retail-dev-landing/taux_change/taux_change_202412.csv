@@ -1,0 +1,4 @@
+date_taux;devise_source;devise_cible;taux_conversion;source_taux
+2024-12-27;MAD;EUR;0.092194;BANK_AL_MAGHRIB
+2024-12-30;MAD;EUR;0.092228;BANK_AL_MAGHRIB
+2024-12-31;MAD;EUR;0.092312;BANK_AL_MAGHRIB

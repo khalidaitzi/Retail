@@ -1,0 +1,33 @@
+id_categorie;code_categorie;libelle_categorie;id_categorie_parent;niveau
+1;SOIN_VISAGE;Soin du visage;;1
+2;SOIN_VISAGE_01;Crèmes hydratantes;1;2
+3;SOIN_VISAGE_02;Sérums;1;2
+4;SOIN_VISAGE_03;Nettoyants & démaquillants;1;2
+5;SOIN_VISAGE_04;Masques;1;2
+6;SOIN_VISAGE_05;Anti-âge;1;2
+7;SOIN_CORPS;Soin du corps;;1
+8;SOIN_CORPS_06;Laits & baumes;7;2
+9;SOIN_CORPS_07;Gels douche;7;2
+10;SOIN_CORPS_08;Gommages;7;2
+11;SOIN_CORPS_09;Soins des mains;7;2
+12;MAQUILLAGE;Maquillage;;1
+13;MAQUILLAGE_10;Teint;12;2
+14;MAQUILLAGE_11;Yeux;12;2
+15;MAQUILLAGE_12;Lèvres;12;2
+16;MAQUILLAGE_13;Ongles;12;2
+17;PARFUM;Parfums;;1
+18;PARFUM_14;Eaux de parfum;17;2
+19;PARFUM_15;Eaux de toilette;17;2
+20;PARFUM_16;Brumes parfumées;17;2
+21;CHEVEUX;Cheveux;;1
+22;CHEVEUX_17;Shampooings;21;2
+23;CHEVEUX_18;Après-shampooings;21;2
+24;CHEVEUX_19;Soins capillaires;21;2
+25;HOMME;Homme;;1
+26;HOMME_20;Rasage;25;2
+27;HOMME_21;Soins visage homme;25;2
+28;HOMME_22;Parfums homme;25;2
+29;COFFRETS;Coffrets cadeaux;;1
+30;COFFRETS_23;Coffrets visage;29;2
+31;COFFRETS_24;Coffrets parfum;29;2
+32;COFFRETS_25;Coffrets corps;29;2

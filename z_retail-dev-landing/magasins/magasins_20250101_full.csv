@@ -1,0 +1,63 @@
+id_magasin;code_magasin;nom_magasin;type_magasin;adresse;code_postal;ville;region;code_pays;devise;surface_m2;date_ouverture;date_fermeture;date_maj
+1;MAG001;Végéflore Paris Centre;BOUTIQUE;117 avenue de la Liberté;75001;Paris;Île-de-France;FR;EUR;114;2019-08-01;;2025-01-01 03:00:00
+2;MAG002;Végéflore Paris;BOUTIQUE;108 rue Nationale;75015;Paris;Île-de-France;FR;EUR;93;2019-02-01;;2025-01-01 03:00:00
+3;MAG003;Végéflore Boulogne-Billancourt;BOUTIQUE;17 boulevard Victor Hugo;92100;Boulogne-Billancourt;Île-de-France;FR;EUR;105;2020-07-01;;2025-01-01 03:00:00
+4;MAG004;Végéflore Versailles;CORNER;52 place de la Gare;78000;Versailles;Île-de-France;France;EUR;13;2017-11-01;;2025-01-01 03:00:00
+5;MAG005;Végéflore Créteil;BOUTIQUE;45 avenue Jean Jaurès;94000;Créteil;Île-de-France;FR;EUR;72;2016-11-01;;2025-01-01 03:00:00
+6;MAG006;Végéflore Lyon Centre;BOUTIQUE;42 place de la Gare;69002;Lyon;Auvergne-Rhône-Alpes;FR;EUR;72;2017-04-01;;2025-01-01 03:00:00
+7;MAG007;Végéflore Villeurbanne;BOUTIQUE;37 rue Sainte-Catherine;69100;Villeurbanne;Auvergne-Rhône-Alpes;FR;EUR;73;2013-11-01;;2025-01-01 03:00:00
+8;MAG008;Végéflore Grenoble;BOUTIQUE;104 avenue de la Liberté;38000;Grenoble;Auvergne-Rhône-Alpes;FR;EUR;70;2016-04-01;;2025-01-01 03:00:00
+9;MAG009;Végéflore Clermont-Ferrand;BOUTIQUE;113 avenue de la Liberté;63000;Clermont-Ferrand;Auvergne-Rhône-Alpes;FR;EUR;121;2017-12-01;;2025-01-01 03:00:00
+10;MAG010;Végéflore Marseille Centre;BOUTIQUE;23 place de la Gare;13001;Marseille;Provence-Alpes-Côte d'Azur;FR;EUR;78;2013-02-01;;2025-01-01 03:00:00
+11;MAG011;Végéflore Nice;CORNER;120 rue du Commerce;06000;Nice;Provence-Alpes-Côte d'Azur;FR;EUR;21;2011-10-01;;2025-01-01 03:00:00
+12;MAG012;Végéflore Aix-en-Provence;BOUTIQUE;9 rue du Commerce;13100;Aix-en-Provence;Provence-Alpes-Côte d'Azur;FR;EUR;69;2020-08-01;;2025-01-01 03:00:00
+13;MAG013;Végéflore Toulon;BOUTIQUE;65 rue de la République;83000;Toulon;Provence-Alpes-Côte d'Azur;FR;EUR;124;2021-09-01;;2025-01-01 03:00:00
+14;MAG014;Végéflore Toulouse;BOUTIQUE;94 rue du Commerce;31000;Toulouse;Occitanie;FR;EUR;44;2014-11-01;;2025-01-01 03:00:00
+15;MAG015;Végéflore Montpellier;BOUTIQUE;90 avenue Jean Jaurès;34000;Montpellier;Occitanie;FR;EUR;67;2010-12-01;;2025-01-01 03:00:00
+16;MAG016;Végéflore Nîmes;BOUTIQUE;55 rue du Commerce;30000;Nîmes;Occitanie;FR;EUR;105;2008-03-01;;2025-01-01 03:00:00
+17;MAG017;Végéflore Bordeaux;BOUTIQUE;85 rue du Commerce;33000;Bordeaux;Nouvelle-Aquitaine;FR;EUR;121;2012-02-01;;2025-01-01 03:00:00
+18;MAG018;Végéflore Limoges;CORNER;69 rue Sainte-Catherine;87000;Limoges;Nouvelle-Aquitaine;FR;EUR;14;2018-09-01;;2025-01-01 03:00:00
+19;MAG019;Végéflore La Rochelle;BOUTIQUE;87 avenue de la Liberté;17000;La Rochelle;Nouvelle-Aquitaine;FR;EUR;79;2016-11-01;;2025-01-01 03:00:00
+20;MAG020;Végéflore Nantes;BOUTIQUE;81 boulevard Victor Hugo;44000;Nantes;Pays de la Loire;FR;EUR;139;2008-04-01;;2025-01-01 03:00:00
+21;MAG021;Végéflore Angers;BOUTIQUE;61 rue Sainte-Catherine;49000;Angers;Pays de la Loire;FR;EUR;48;2008-10-01;;2025-01-01 03:00:00
+22;MAG022;Végéflore Le Mans;BOUTIQUE;77 avenue de la Liberté;72000;Le Mans;Pays de la Loire;FR;EUR;86;2020-03-01;;2025-01-01 03:00:00
+23;MAG023;Végéflore Rennes;BOUTIQUE;95 rue de la République;35000;Rennes;Bretagne;FR;EUR;63;2017-06-01;;2025-01-01 03:00:00
+24;MAG024;Végéflore Brest;BOUTIQUE;55 rue Nationale;29200;Brest;Bretagne;FR;EUR;74;2010-05-01;;2025-01-01 03:00:00
+25;MAG025;Végéflore Vannes;CORNER;31 Galerie Grand Littoral;56000;Vannes;Bretagne;FR;EUR;15;2008-03-01;;2025-01-01 03:00:00
+26;MAG026;Végéflore Lille;BOUTIQUE;26 Galerie Grand Littoral;59000;Lille;Hauts-de-France;FR;EUR;42;2012-02-01;;2025-01-01 03:00:00
+27;MAG027;Végéflore Amiens;BOUTIQUE;57 rue Nationale;80000;Amiens;Hauts-de-France;FR;EUR;66;2008-04-01;;2025-01-01 03:00:00
+28;MAG028;Végéflore Strasbourg;BOUTIQUE;67 rue de la République;67000;Strasbourg;Grand Est;FR;EUR;71;2018-02-01;;2025-01-01 03:00:00
+29;MAG029;Végéflore Metz;BOUTIQUE;117 Galerie Grand Littoral;57000;Metz;Grand Est;FR;EUR;111;2015-01-01;;2025-01-01 03:00:00
+30;MAG030;Végéflore Reims;BOUTIQUE;119 avenue Jean Jaurès;51100;Reims;Grand Est;FR;EUR;132;2009-02-01;;2025-01-01 03:00:00
+31;MAG031;Végéflore Nancy;BOUTIQUE;13 boulevard Victor Hugo;54000;Nancy;Grand Est;FR;EUR;77;2022-09-01;;2025-01-01 03:00:00
+32;MAG032;Végéflore Dijon;CORNER;30 Galerie Grand Littoral;21000;Dijon;Bourgogne-Franche-Comté;FR;EUR;14;2019-02-01;;2025-01-01 03:00:00
+33;MAG033;Végéflore Besançon;BOUTIQUE;114 place de la Gare;25000;Besançon;Bourgogne-Franche-Comté;FR;EUR;140;2010-03-01;;2025-01-01 03:00:00
+34;MAG034;Végéflore Rouen;BOUTIQUE;54 boulevard Victor Hugo;76000;Rouen;Normandie;FR;EUR;129;2014-03-01;;2025-01-01 03:00:00
+35;MAG035;Végéflore Caen;BOUTIQUE;42 rue Sainte-Catherine;14000;Caen;Normandie;FR;EUR;134;2008-07-01;;2025-01-01 03:00:00
+36;MAG036;Végéflore Tours;BOUTIQUE;88 rue de la République;37000;Tours;Centre-Val de Loire;FR;EUR;56;2010-09-01;;2025-01-01 03:00:00
+37;MAG037;Végéflore Orléans;BOUTIQUE;22 Centre commercial Les Portes;45000;Orléans;Centre-Val de Loire;FR;EUR;50;2015-11-01;;2025-01-01 03:00:00
+38;MAG038;Végéflore Ajaccio;BOUTIQUE;35 avenue Jean Jaurès;20000;Ajaccio;Corse;FR;EUR;101;2015-10-01;;2025-01-01 03:00:00
+39;MAG039;Végéflore Saint-Étienne;CORNER;39 Centre commercial Les Portes;42000;Saint-Étienne;Auvergne-Rhône-Alpes;FR;EUR;16;2009-08-01;;2025-01-01 03:00:00
+40;MAG040;Végéflore Perpignan;BOUTIQUE;105 rue Nationale;66000;Perpignan;Occitanie;FR;EUR;45;2015-05-01;;2025-01-01 03:00:00
+41;MAG041;Végéflore Pau;BOUTIQUE;107 avenue Jean Jaurès;64000;Pau;Nouvelle-Aquitaine;FR;EUR;73;2009-04-01;;2025-01-01 03:00:00
+42;MAG042;Végéflore Annecy;BOUTIQUE;53 Galerie Grand Littoral;74000;Annecy;Auvergne-Rhône-Alpes;FR;EUR;112;2019-07-01;;2025-01-01 03:00:00
+43;MAG043;Végéflore Poitiers;BOUTIQUE;36 Galerie Grand Littoral;86000;Poitiers;Nouvelle-Aquitaine;FR;EUR;140;2017-11-01;;2025-01-01 03:00:00
+44;MAG044;Végéflore Outlet Roubaix;OUTLET;100 place de la Gare;59100;Roubaix;Hauts-de-France;FR;EUR;220;2019-04-01;;2025-01-01 03:00:00
+46;MAG046;Végéflore Calais;BOUTIQUE;80 Centre commercial Les Portes;62100;Calais;Hauts-de-France;FR;EUR;55;2012-03-01;;2025-01-01 03:00:00
+47;MAG047;Végéflore Bruxelles;BOUTIQUE;110 rue Nationale;1000;Bruxelles;Bruxelles-Capitale;BE;EUR;94;2014-09-01;;2025-01-01 03:00:00
+48;MAG048;Végéflore Ixelles;BOUTIQUE;41 avenue Jean Jaurès;1050;Ixelles;Bruxelles-Capitale;BE;EUR;64;2020-12-01;;2025-01-01 03:00:00
+49;MAG049;Végéflore Liège;BOUTIQUE;13 rue Sainte-Catherine;4000;Liège;Wallonie;BE;EUR;87;2022-02-01;;2025-01-01 03:00:00
+50;MAG050;Végéflore Namur;BOUTIQUE;20 rue du Commerce;5000;Namur;Wallonie;BE;EUR;52;2015-09-01;;2025-01-01 03:00:00
+51;MAG051;Végéflore Charleroi;BOUTIQUE;45 rue Nationale;6000;Charleroi;Wallonie;BE;EUR;80;2013-09-01;;2025-01-01 03:00:00
+52;MAG052;Végéflore Mons;BOUTIQUE;16 place de la Gare;7000;Mons;Wallonie;BE;EUR;46;2015-09-01;;2025-01-01 03:00:00
+53;MAG053;Végéflore Gand;BOUTIQUE;102 rue de la République;9000;Gand;Flandre;BE;EUR;66;2013-01-01;;2025-01-01 03:00:00
+54;MAG054;Végéflore Anvers;BOUTIQUE;113 rue du Commerce;2000;Anvers;Flandre;BE;EUR;98;2012-12-01;;2025-01-01 03:00:00
+55;MAG055;Végéflore Casablanca;BOUTIQUE;98 Morocco Mall;20000;Casablanca;Casablanca-Settat;MA;MAD;99;2022-11-01;;2025-01-01 03:00:00
+56;MAG056;Végéflore Casablanca Maarif;BOUTIQUE;128 Twin Center;20250;Casablanca;Casablanca-Settat;MA;MAD;95;2022-01-01;;2025-01-01 03:00:00
+57;MAG057;Végéflore Rabat;BOUTIQUE;123 boulevard Mohammed V;10000;Rabat;Rabat-Salé-Kénitra;MA;MAD;61;2020-01-01;;2025-01-01 03:00:00
+58;MAG058;Végéflore Marrakech;BOUTIQUE;30 avenue Mohammed VI;40000;Marrakech;Marrakech-Safi;MA;MAD;66;2022-08-01;;2025-01-01 03:00:00
+59;MAG059;Végéflore Tanger;BOUTIQUE;261 boulevard Mohammed V;90000;Tanger;Tanger-Tétouan-Al Hoceïma;MA;MAD;94;2018-12-01;;2025-01-01 03:00:00
+60;MAG060;Végéflore Agadir;BOUTIQUE;262 Marina Shopping;80000;Agadir;Souss-Massa;MA;MAD;68;2019-04-01;;2025-01-01 03:00:00
+62;MAG062;E-shop Végéflore Europe;WEB;Plateforme e-commerce;35000;Rennes;Bretagne;FR;EUR;0;2014-01-01;;2025-01-01 03:00:00
+63;MAG063;E-shop Végéflore Maroc;WEB;Plateforme e-commerce;20000;Casablanca;Casablanca-Settat;MA;MAD;0;2021-06-01;;2025-01-01 03:00:00
+64;MAG064;Entrepôt logistique Rennes;ENTREPOT;ZI Sud-Est;35000;Rennes;Bretagne;FR;EUR;12000;2010-01-01;;2025-01-01 03:00:00

@@ -1,0 +1,4 @@
+id_magasin;code_magasin;nom_magasin;type_magasin;adresse;code_postal;ville;region;code_pays;devise;surface_m2;date_ouverture;date_fermeture;date_maj
+45;MAG045;Végéflore Montpellier Odysseum;BOUTIQUE;47 rue Sainte-Catherine;34000;Montpellier;Occitanie;FR;EUR;95;2025-09-06;;2026-03-01 03:00:00
+46;MAG046;Végéflore Calais;BOUTIQUE;80 Centre commercial Les Portes;62100;Calais;Hauts-de-France;FR;EUR;55;2012-03-01;2026-02-28;2026-03-01 03:00:00
+61;MAG061;Végéflore Tanger City Mall;CORNER;10 Galerie Grand Littoral;90000;Tanger;Tanger-Tétouan-Al Hoceïma;MA;MAD;25;2025-11-15;;2026-03-01 03:00:00
